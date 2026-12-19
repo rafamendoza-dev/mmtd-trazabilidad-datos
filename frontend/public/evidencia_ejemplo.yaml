@@ -1,0 +1,125 @@
+# Evidencia estructurada para el instrumento MMTD (Nivel B)
+# Organización ficticia de las secciones 8.6 y 9.8 del informe
+# Esquema 1.1: matriz 0.4, de 55 criterios (versión 1.2 del instrumento)
+version_esquema: "1.1"
+organizacion: "Organización ficticia de ejemplo"
+perfil_legal: ninguno
+respuestas:
+  - criterio: D1-N2-a
+    valor: Sí
+    evidencia: "Inventario de repositorios con datos personales, versión 3 (octubre de 2026)"
+  - criterio: D1-N2-b
+    valor: Sí
+  - criterio: D1-N2-c
+    valor: Sí
+  - criterio: D1-N3-a
+    valor: Sí
+  - criterio: D1-N3-b
+    valor: Sí
+  - criterio: D1-N3-c
+    valor: Sí
+  - criterio: D1-N3-d
+    valor: Sí
+  - criterio: D1-N4-a
+    valor: Sí
+  - criterio: D1-N4-b
+    valor: Parcial
+  - criterio: D1-N5-a
+    valor: No
+  - criterio: D1-N5-b
+    valor: No
+  - criterio: D2-N2-a
+    valor: Sí
+  - criterio: D2-N2-b
+    valor: Sí
+  - criterio: D2-N3-a
+    valor: Sí
+  - criterio: D2-N3-b
+    valor: Sí
+  - criterio: D2-N3-c
+    valor: Sí
+  - criterio: D2-N4-a
+    valor: Sí
+  - criterio: D2-N4-b
+    valor: Sí
+  - criterio: D2-N5-a
+    valor: No
+  - criterio: D2-N5-b
+    valor: No
+  - criterio: D3-N2-a
+    valor: Sí
+  - criterio: D3-N2-b
+    valor: Sí
+  - criterio: D3-N3-a
+    valor: Sí
+  - criterio: D3-N3-b
+    valor: Parcial
+  - criterio: D3-N3-c
+    valor: Sí
+  - criterio: D3-N4-a
+    valor: No
+  - criterio: D3-N4-b
+    valor: No
+  - criterio: D3-N5-a
+    valor: No
+  - criterio: D3-N5-b
+    valor: No
+  - criterio: D4-N2-a
+    valor: Sí
+  - criterio: D4-N2-b
+    valor: No
+    evidencia: "Los repositorios de datos sensibles no registran accesos de lectura"
+  - criterio: D4-N3-a
+    valor: Sí
+  - criterio: D4-N3-b
+    valor: Sí
+  - criterio: D4-N3-c
+    valor: Sí
+  - criterio: D4-N4-a
+    valor: No
+  - criterio: D4-N4-b
+    valor: No
+  - criterio: D4-N5-a
+    valor: No
+  - criterio: D4-N5-b
+    valor: No
+  - criterio: D5-N2-a
+    valor: Sí
+  - criterio: D5-N2-b
+    valor: Sí
+  - criterio: D5-N3-a
+    valor: No
+  - criterio: D5-N3-b
+    valor: Parcial
+    evidencia: "Procedimiento de incidentes sin responsable asignado para notificar a la Agencia"
+  - criterio: D5-N3-c
+    valor: Sí
+  - criterio: D5-N4-a
+    valor: No
+  - criterio: D5-N4-b
+    valor: No
+  - criterio: D5-N5-a
+    valor: No
+  - criterio: D5-N5-b
+    valor: No
+  - criterio: D6-N2-a
+    valor: Sí
+  - criterio: D6-N2-b
+    valor: Sí
+  - criterio: D6-N3-a
+    valor: Sí
+  - criterio: D6-N3-b
+    valor: Sí
+  - criterio: D6-N4-a
+    valor: No
+  - criterio: D6-N4-b
+    valor: No
+  - criterio: D6-N5-a
+    valor: No
+  - criterio: D6-N5-b
+    valor: No
+esfuerzo:
+  D4-N2-b: Medio
+  D5-N3-a: Medio
+  D5-N3-b: Bajo
+  D3-N3-b: Alto

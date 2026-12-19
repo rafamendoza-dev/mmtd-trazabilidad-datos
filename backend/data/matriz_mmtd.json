@@ -1,0 +1,1126 @@
+{
+  "modelo": "MMTD - Modelo de Madurez de Trazabilidad de Datos",
+  "version": "0.4",
+  "niveles": [
+    {
+      "numero": 1,
+      "nombre": "Inicial"
+    },
+    {
+      "numero": 2,
+      "nombre": "Gestionado"
+    },
+    {
+      "numero": 3,
+      "nombre": "Definido"
+    },
+    {
+      "numero": 4,
+      "nombre": "Medido"
+    },
+    {
+      "numero": 5,
+      "nombre": "Optimizado"
+    }
+  ],
+  "dimensiones": [
+    {
+      "id": "D1",
+      "nombre": "Descubrimiento e Inventario",
+      "proposito": "Identificar qué datos personales y sensibles existen y en qué sistemas residen.",
+      "pregunta": "¿Qué datos sensibles existen y dónde residen?",
+      "criterios": [
+        {
+          "id": "D1-N2-a",
+          "nivel": 2,
+          "texto": "Existe un inventario documentado de los sistemas y bases de datos que almacenan datos personales o sensibles.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.9",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-07",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D1-N2-b",
+          "nivel": 2,
+          "texto": "El inventario permite identificar qué sistemas contienen datos personales, para determinar si un incidente que los afecte es significativo.",
+          "mapeo_normativo": [
+            {
+              "marco": "Ley N° 21.663",
+              "referencia": "art. 27",
+              "obligados": [
+                "PSE",
+                "OIV"
+              ]
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-07",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D1-N2-c",
+          "nivel": 2,
+          "texto": "Cada sistema o base de datos del inventario tiene un responsable asignado.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.9",
+              "obligados": []
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 3° e)",
+              "obligados": [
+                "todos"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D1-N3-a",
+          "nivel": 3,
+          "texto": "El inventario cubre todos los entornos de la organización (local, nube y servicios de terceros).",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.9",
+              "obligados": []
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 15 bis",
+              "obligados": [
+                "todos"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D1-N3-b",
+          "nivel": 3,
+          "texto": "Para cada sistema o base de datos del inventario se indica qué tipos de datos personales guarda (p. ej., de identificación, de contacto, financieros o de salud).",
+          "mapeo_normativo": [
+            {
+              "marco": "LPDP",
+              "referencia": "art. 49",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.34",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D1-N3-c",
+          "nivel": 3,
+          "texto": "El inventario se actualiza mediante un procedimiento formal cada vez que se agrega, retira o cambia un sistema.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.9",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-08",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D1-N3-d",
+          "nivel": 3,
+          "texto": "Para cada sistema o base de datos del inventario se indica para qué se usan los datos personales (la finalidad de su tratamiento).",
+          "mapeo_normativo": [
+            {
+              "marco": "LPDP",
+              "referencia": "art. 3° b)",
+              "obligados": [
+                "todos"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D1-N4-a",
+          "nivel": 4,
+          "texto": "Con una frecuencia definida (p. ej., trimestral), se calcula y registra qué porcentaje de los sistemas con datos personales todavía no está en el inventario.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "cl. 9.1",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "GV.OV-03",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D1-N4-b",
+          "nivel": 4,
+          "texto": "Se emplean herramientas de descubrimiento automatizado que detectan datos personales en sistemas o bases de datos no inventariados.",
+          "mapeo_normativo": [
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-07",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "DE.CM-09",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D1-N5-a",
+          "nivel": 5,
+          "texto": "El descubrimiento es continuo y los nuevos sistemas o bases de datos con datos sensibles se incorporan automáticamente al inventario.",
+          "mapeo_normativo": [
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-08",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.9",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D1-N5-b",
+          "nivel": 5,
+          "texto": "Los hallazgos de incidentes y auditorías se usan para corregir el proceso de inventario, con acciones de mejora registradas.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "cl. 10.1",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.IM-03",
+              "obligados": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "nombre": "Clasificación",
+      "proposito": "Asignar a cada dato una categoría que determine el nivel de protección que requiere.",
+      "pregunta": "¿Qué nivel de protección requiere cada dato?",
+      "criterios": [
+        {
+          "id": "D2-N2-a",
+          "nivel": 2,
+          "texto": "Existe un esquema de clasificación documentado que distingue, al menos, dato público, dato personal y dato personal sensible.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.12",
+              "obligados": []
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 2° f) y g)",
+              "obligados": [
+                "todos"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D2-N2-b",
+          "nivel": 2,
+          "texto": "Los sistemas del inventario que guardan datos sensibles tienen asignada una categoría según el esquema de clasificación documentado de la organización (al menos: dato público, dato personal y dato personal sensible).",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.12",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-05",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D2-N3-a",
+          "nivel": 3,
+          "texto": "El esquema de clasificación define, para cada categoría, los requisitos de protección que debe cumplir (p. ej., cifrado, acceso restringido o tiempo de retención).",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.12",
+              "obligados": []
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 14 quinquies",
+              "obligados": [
+                "todos"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D2-N3-b",
+          "nivel": 3,
+          "texto": "La categoría de clasificación queda marcada dentro de los propios sistemas mediante una etiqueta o metadato (p. ej., etiquetas de sensibilidad en Microsoft 365, tags en la nube o un campo de clasificación en la base de datos), usando los mismos nombres de categoría en todos los sistemas.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.13",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-07",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D2-N3-c",
+          "nivel": 3,
+          "texto": "El esquema de clasificación se aplica a todos los sistemas y bases de datos del inventario, y no solo a los críticos.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.12",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-05",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D2-N4-a",
+          "nivel": 4,
+          "texto": "Con una frecuencia definida, se revisa una muestra de datos o sistemas para comprobar que están bien clasificados, y se registra el porcentaje de casos mal clasificados.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "cl. 9.1",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "GV.OV-03",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D2-N4-b",
+          "nivel": 4,
+          "texto": "Los tratamientos que la clasificación identifica como de alto riesgo para las personas (p. ej., uso de datos sensibles, tratamientos masivos o elaboración de perfiles) se someten a una evaluación de impacto en protección de datos personales (EIPD) antes de iniciarse.",
+          "mapeo_normativo": [
+            {
+              "marco": "LPDP",
+              "referencia": "art. 15 ter",
+              "obligados": [
+                "todos"
+              ]
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "GV.OC-03",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D2-N5-a",
+          "nivel": 5,
+          "texto": "La clasificación se asigna o se sugiere automáticamente al ingresar datos nuevos a los sistemas.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.12",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.13",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D2-N5-b",
+          "nivel": 5,
+          "texto": "El esquema de clasificación se revisa ante cambios normativos o lecciones de incidentes, con control de versiones.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.31",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "GV.OC-03",
+              "obligados": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "nombre": "Captura de Linaje",
+      "proposito": "Registrar el recorrido de los datos sensibles desde su origen, a través de sus transformaciones, hasta sus destinos.",
+      "pregunta": "¿De dónde viene el dato, cómo se transformó y hacia dónde fluyó?",
+      "criterios": [
+        {
+          "id": "D3-N2-a",
+          "nivel": 2,
+          "texto": "Los flujos de datos sensibles de los procesos críticos están documentados (origen, transformaciones principales y destinos), aunque sea de forma manual.",
+          "mapeo_normativo": [
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-03",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.14",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D3-N2-b",
+          "nivel": 2,
+          "texto": "Las transferencias de datos personales a terceros están identificadas y documentadas.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.14",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.19",
+              "obligados": []
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "arts. 15 y 15 bis",
+              "obligados": [
+                "todos"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D3-N3-a",
+          "nivel": 3,
+          "texto": "El linaje de los datos sensibles está documentado de extremo a extremo.",
+          "mapeo_normativo": [
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-03",
+              "obligados": []
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 3° e)",
+              "obligados": [
+                "todos"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D3-N3-b",
+          "nivel": 3,
+          "texto": "El linaje de los datos sensibles se registra en un formato estructurado y común para toda la organización, ya sea un estándar abierto (p. ej., OpenLineage o W3C PROV) o el modelo de una herramienta de catálogo de datos (p. ej., Microsoft Purview, Apache Atlas, DataHub u OpenMetadata), y no en documentos o diagramas sueltos.",
+          "mapeo_normativo": [
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-07",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.14",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D3-N3-c",
+          "nivel": 3,
+          "texto": "El linaje registrado muestra dos vistas: la técnica (sistemas, tablas y procesos por donde pasa el dato) y la de negocio (proceso, finalidad y área responsable).",
+          "mapeo_normativo": [
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-07",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.14",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D3-N4-a",
+          "nivel": 4,
+          "texto": "El linaje se captura automáticamente desde los procesos de integración y transformación de datos.",
+          "mapeo_normativo": [
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-03",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.AM-08",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D3-N4-b",
+          "nivel": 4,
+          "texto": "Con una frecuencia definida, se mide qué porcentaje de los flujos de datos sensibles tiene su linaje registrado y actualizado, es decir, que refleja cómo funciona hoy el flujo.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "cl. 9.1",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "GV.OV-03",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D3-N5-a",
+          "nivel": 5,
+          "texto": "Las discrepancias entre el linaje registrado y los flujos observados se detectan automáticamente y generan alertas.",
+          "mapeo_normativo": [
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "DE.CM-09",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.8.16",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D3-N5-b",
+          "nivel": 5,
+          "texto": "El linaje se usa para evaluar el impacto sobre los datos sensibles antes de modificar sistemas o procesos.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.8.32",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.IM-03",
+              "obligados": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "nombre": "Control de Acceso basado en Linaje",
+      "proposito": "Asegurar que el acceso a los datos sensibles, y a sus derivados, se controle y registre según su clasificación.",
+      "pregunta": "¿Los datos derivados heredan la protección del dato de origen?",
+      "criterios": [
+        {
+          "id": "D4-N2-a",
+          "nivel": 2,
+          "texto": "Existe una política de control de acceso documentada, basada en el principio de mínimo privilegio, que se aplica tanto a los sistemas que guardan datos sensibles como a sus copias y extractos (p. ej., respaldos, exportaciones o bases de prueba).",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.15",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "PR.AA-05",
+              "obligados": []
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 14 quinquies",
+              "obligados": [
+                "todos"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D4-N2-b",
+          "nivel": 2,
+          "texto": "Los accesos a los datos sensibles se registran, indicando quién accedió, a qué datos y cuándo, tanto en los sistemas de origen como en los sistemas que reciben copias de esos datos.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.8.15",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "PR.PS-04",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D4-N3-a",
+          "nivel": 3,
+          "texto": "Los permisos de acceso a los datos sensibles y a sus copias se asignan según la clasificación del dato de origen, identificado mediante el linaje.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.15",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "PR.AA-05",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D4-N3-b",
+          "nivel": 3,
+          "texto": "Existe un procedimiento definido para que las copias, extractos o réplicas de datos sensibles (p. ej., respaldos, exportaciones a Excel o bases de prueba) reciban al menos la misma clasificación y protección que el dato original, usando el linaje para identificar de dónde provienen.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.12",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "PR.DS-01",
+              "obligados": []
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 14 quinquies",
+              "obligados": [
+                "todos"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D4-N3-c",
+          "nivel": 3,
+          "texto": "Los permisos de acceso a los datos sensibles y a sus copias se revisan con una periodicidad definida (p. ej., semestral).",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.18",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "PR.AA-05",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D4-N4-a",
+          "nivel": 4,
+          "texto": "Con una frecuencia definida, se revisa si las copias, extractos y réplicas de datos sensibles mantienen la protección de su origen, y se registra qué porcentaje tiene una protección menor que la del dato original.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "cl. 9.1",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "GV.OV-03",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D4-N4-b",
+          "nivel": 4,
+          "texto": "Los registros de acceso a los datos sensibles y a sus copias se monitorean para detectar accesos anómalos, usando el linaje para relacionar el acceso a una copia con su dato de origen.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.8.16",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "DE.CM-03",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D4-N5-a",
+          "nivel": 5,
+          "texto": "Las políticas de acceso se propagan automáticamente por el linaje, de modo que la clasificación del origen aplica controles en los destinos.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.15",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "PR.AA-05",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D4-N5-b",
+          "nivel": 5,
+          "texto": "Se aplican automáticamente seudonimización, enmascaramiento o cifrado a los datos sensibles derivados, según su uso.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.8.11",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.8.24",
+              "obligados": []
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 14 quinquies",
+              "obligados": [
+                "todos"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "nombre": "Respuesta a Incidentes/Forense",
+      "proposito": "Determinar con rapidez y evidencia qué datos, sistemas y titulares afectó un incidente.",
+      "pregunta": "¿Qué datos y titulares afectó una vulneración?",
+      "criterios": [
+        {
+          "id": "D5-N2-a",
+          "nivel": 2,
+          "texto": "Existe un procedimiento de respuesta a incidentes que contempla explícitamente los incidentes que afectan datos personales.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.24",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.26",
+              "obligados": []
+            },
+            {
+              "marco": "Ley N° 21.663",
+              "referencia": "art. 7°",
+              "obligados": [
+                "PSE",
+                "OIV"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D5-N2-b",
+          "nivel": 2,
+          "texto": "Ante un incidente, la organización puede identificar, aunque sea manualmente, los sistemas afectados que contienen datos personales.",
+          "mapeo_normativo": [
+            {
+              "marco": "Ley N° 21.663",
+              "referencia": "art. 27",
+              "obligados": [
+                "PSE",
+                "OIV"
+              ]
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "RS.AN-03",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D5-N3-a",
+          "nivel": 3,
+          "texto": "El procedimiento usa el inventario y el linaje para determinar las categorías de datos y el número aproximado de titulares afectados.",
+          "mapeo_normativo": [
+            {
+              "marco": "LPDP",
+              "referencia": "art. 14 sexies",
+              "obligados": [
+                "todos"
+              ]
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "RS.AN-08",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.25",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D5-N3-b",
+          "nivel": 3,
+          "texto": "El procedimiento de respuesta asigna un responsable para cada notificación que exige la ley (a la Agencia Nacional de Ciberseguridad, si corresponde, y a la Agencia de Protección de Datos Personales).",
+          "mapeo_normativo": [
+            {
+              "marco": "Ley N° 21.663",
+              "referencia": "art. 9°",
+              "obligados": [
+                "PSE",
+                "OIV"
+              ]
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 14 sexies",
+              "obligados": [
+                "todos"
+              ]
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "RS.CO-02",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D5-N3-c",
+          "nivel": 3,
+          "texto": "El procedimiento fija plazos internos de notificación compatibles con los plazos legales aplicables a la organización: alerta temprana de 3 horas, actualización de 72 horas e informe final de 15 días, si es prestadora de servicios esenciales u operadora de importancia vital, y notificación sin dilaciones indebidas a la Agencia de Protección de Datos Personales, en todo caso.",
+          "mapeo_normativo": [
+            {
+              "marco": "Ley N° 21.663",
+              "referencia": "art. 9°",
+              "obligados": [
+                "PSE",
+                "OIV"
+              ]
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 14 sexies",
+              "obligados": [
+                "todos"
+              ]
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "RS.CO-02",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D5-N4-a",
+          "nivel": 4,
+          "texto": "Los registros de acceso y de linaje se conservan con integridad protegida durante un período definido, para su uso como evidencia forense.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.28",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.8.15",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "RS.AN-07",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D5-N4-b",
+          "nivel": 4,
+          "texto": "En simulacros periódicos se mide el tiempo que toma determinar el alcance de un incidente sobre datos sensibles.",
+          "mapeo_normativo": [
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.IM-02",
+              "obligados": []
+            },
+            {
+              "marco": "Ley N° 21.663",
+              "referencia": "art. 9°",
+              "obligados": [
+                "PSE",
+                "OIV"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D5-N5-a",
+          "nivel": 5,
+          "texto": "El alcance de un incidente (datos, sistemas y titulares afectados) se reconstruye de forma automatizada a partir del linaje y de los registros de acceso.",
+          "mapeo_normativo": [
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "RS.AN-03",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "RS.AN-08",
+              "obligados": []
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 14 sexies",
+              "obligados": [
+                "todos"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D5-N5-b",
+          "nivel": 5,
+          "texto": "Las lecciones aprendidas de incidentes y simulacros actualizan el inventario, la clasificación y los controles, con acciones registradas.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.27",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.IM-03",
+              "obligados": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "nombre": "Evidencia/Reporte para Auditoría",
+      "proposito": "Demostrar ante un tercero, con evidencia verificable, que los controles anteriores existen y funcionan.",
+      "pregunta": "¿Puede demostrarse lo anterior ante un fiscalizador?",
+      "criterios": [
+        {
+          "id": "D6-N2-a",
+          "nivel": 2,
+          "texto": "Se conservan registros de las acciones del sistema de gestión de seguridad relacionadas con los datos sensibles.",
+          "mapeo_normativo": [
+            {
+              "marco": "Ley N° 21.663",
+              "referencia": "art. 8° b)",
+              "obligados": [
+                "OIV"
+              ]
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.33",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D6-N2-b",
+          "nivel": 2,
+          "texto": "Existe un registro de las vulneraciones de seguridad que afectan datos personales, con su naturaleza, efectos y medidas adoptadas.",
+          "mapeo_normativo": [
+            {
+              "marco": "LPDP",
+              "referencia": "art. 14 sexies",
+              "obligados": [
+                "todos"
+              ]
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.27",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D6-N3-a",
+          "nivel": 3,
+          "texto": "La organización puede generar, mediante un procedimiento definido, un informe que acredite las medidas de seguridad aplicadas a los datos personales.",
+          "mapeo_normativo": [
+            {
+              "marco": "LPDP",
+              "referencia": "art. 3° e)",
+              "obligados": [
+                "todos"
+              ]
+            },
+            {
+              "marco": "LPDP",
+              "referencia": "art. 14 a)",
+              "obligados": [
+                "todos"
+              ]
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "GV.OC-03",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D6-N3-b",
+          "nivel": 3,
+          "texto": "Las evidencias de inventario, clasificación, linaje y accesos se almacenan de forma centralizada y vinculadas al requisito normativo que respaldan.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.33",
+              "obligados": []
+            },
+            {
+              "marco": "Ley N° 21.663",
+              "referencia": "art. 8° b)",
+              "obligados": [
+                "OIV"
+              ]
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "GV.OC-03",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D6-N4-a",
+          "nivel": 4,
+          "texto": "Se mide el tiempo y la completitud con que se responde a un requerimiento de evidencia, mediante simulaciones de fiscalización.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "cl. 9.1",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "GV.OV-03",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D6-N4-b",
+          "nivel": 4,
+          "texto": "La seguridad del tratamiento de datos personales se revisa de forma independiente con una periodicidad definida.",
+          "mapeo_normativo": [
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "A.5.35",
+              "obligados": []
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "ID.IM-01",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D6-N5-a",
+          "nivel": 5,
+          "texto": "Los reportes de cumplimiento se generan de forma automática y continua a partir de las evidencias registradas.",
+          "mapeo_normativo": [
+            {
+              "marco": "Ley N° 21.663",
+              "referencia": "art. 8° a)",
+              "obligados": [
+                "OIV"
+              ]
+            },
+            {
+              "marco": "NIST CSF 2.0",
+              "referencia": "GV.OV-03",
+              "obligados": []
+            }
+          ]
+        },
+        {
+          "id": "D6-N5-b",
+          "nivel": 5,
+          "texto": "Los resultados de auditorías y fiscalizaciones alimentan un modelo de prevención de infracciones, con mejoras registradas.",
+          "mapeo_normativo": [
+            {
+              "marco": "LPDP",
+              "referencia": "art. 49",
+              "obligados": []
+            },
+            {
+              "marco": "ISO/IEC 27001:2022",
+              "referencia": "cl. 10.1",
+              "obligados": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
